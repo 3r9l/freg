@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مجموعة مدارس نبراس الأخوين | Groupe Scolaire Nibrasse Al Akhawaiine</title>
+
+  <!-- Arabic Editorial Typography (Thmanyah-inspired pairing) + Modern Latin Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="entry-active">
+
+  <!-- =========================================================
+       1. ANIMATED SPLASH / ENTRY SCREEN (Exact Left/Right Layout)
+       ========================================================= -->
+  <div id="entry-screen" class="entry-screen" role="dialog" aria-modal="true" aria-label="Welcome / Entry Screen">
+    <div class="entry-bg-pattern"></div>
+
+    <div class="entry-container">
+      <!-- Trilingual Welcome Banner -->
+      <header class="entry-welcome animate-fade-down">
+        <p class="welcome-ar">أهلاً بك في صفحتنا</p>
+        <div class="welcome-sub">
+          <span>Welcome to our page</span>
+          <span class="dot-sep">•</span>
+          <span>Bienvenue sur notre page</span>
+        </div>
+      </header>
+
+      <!-- Main Split Grid: Forced LTR so Left = School Logo, Right = Moroccan Emblem + Language Selector -->
+      <div class="entry-split-grid">
+
+        <!-- LEFT SIDE: School Logo & Credits -->
+        <div class="entry-side entry-left animate-slide-left">
+          <div class="logo-card school-card">
+            <img
+              src="school-logo.jpg"
+              alt="مجموعة مدارس نبراس الأخوين - Groupe Scolaire Nibrasse Al Akhawaiine"
+              class="school-logo-img js-school-logo"
+            />
+          </div>
+          <h1 class="school-name-ar">مجموعة مدارس نبراس الأخوين</h1>
+          <p class="school-name-fr">Groupe Scolaire Nibrasse Al Akhawaiine</p>
+          <div class="school-credits">
+            <p>Designed by student: <strong>Abderhman Daish</strong></p>
+            <p>Founded by: <strong>Mr. Younnes</strong></p>
+          </div>
+        </div>
+
+        <!-- Vertical Gold Divider (Desktop) -->
+        <div class="entry-divider" aria-hidden="true"></div>
+
+        <!-- RIGHT SIDE: Moroccan Emblem, Region Label & Language Selector -->
+        <div class="entry-side entry-right animate-slide-right">
+          <div class="logo-card emblem-card">
+            <img
+              src="morocco-emblem.jpg"
+              alt="شعار المملكة المغربية - Coat of Arms of the Kingdom of Morocco"
+              class="emblem-logo-img js-morocco-emblem"
+            />
+          </div>
+          <h2 class="emblem-label-ar">جهة العيون الساقية الحمراء</h2>
+          <p class="emblem-label-sub">Laâyoune-Sakia El Hamra Region • Région de Laâyoune-Sakia El Hamra</p>
+
+          <!-- Language Selector directly below the Moroccan Emblem -->
+          <div class="lang-selector-box">
+            <p class="lang-prompt">اختر لغتك للدخول • Choose your language •
