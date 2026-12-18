@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المؤسسة التعليمية | Établissement Scolaire</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand-logos" aria-label="شعارات المؤسسة">
+      <img src="./akhawi.png" alt="شعار المدرسة" data-asset="school" />
+      <img src="./ppp.jpg" alt="شعار المملكة المغربية" data-asset="morocco" />
+    </div>
+
+    <nav class="menu" aria-label="القائمة الرئيسية">
+      <a href="#home" data-i18n="navHome">الرئيسية</a>
+      <a href="#programs" data-i18n="navPrograms">البرامج</a>
+      <a href="#contact" data-i18n="navContact">تواصل معنا</a>
+    </nav>
+
+    <div class="lang-switch" role="group" aria-label="تغيير اللغة">
+      <button type="button" data-lang="ar" class="active">العربية</button>
+      <button type="button" data-lang="fr">FR</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <h1 data-i18n="title">مرحباً بكم في مؤسستنا التعليمية</h1>
+      <p data-i18n="subtitle">منصة مدرسية ثلاثية اللغات تعرض الأخبار، البرامج الدراسية، والحياة المدرسية.</p>
+    </section>
+
+    <section id="programs" class="cards-grid">
+      <article class="card">
+        <h2 data-i18n="card1Title">التعليم والتكوين</h2>
+        <p data-i18n="card1Body">مسارات دراسية واضحة ومواكبة مستمرة للتلاميذ في مختلف المستويات.</p>
+      </article>
+      <article class="card" id="contact">
+        <h2 data-i18n="card2Title">الإدارة والتواصل</h2>
+        <p data-i18n="card2Body">استقبال الاستفسارات والمواعيد الإدارية طوال أيام العمل الرسمية.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span data-i18n="footer">جميع الحقوق محفوظة — GitHub Pages</span>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
